@@ -1,0 +1,31 @@
+Step1 .Prerequisites
+<img width="623" height="26" alt="image" src="https://github.com/user-attachments/assets/5601e7d5-b3e5-444b-936f-01f25f6cc3a2" />
+<img width="408" height="26" alt="image" src="https://github.com/user-attachments/assets/5654bbca-d918-4118-9591-4a17dfefdda1" />
+<img width="458" height="22" alt="image" src="https://github.com/user-attachments/assets/c75f0110-81c9-49ab-9576-1981a42e1a5b" />
+
+Add below OS groups
+<img width="431" height="72" alt="image" src="https://github.com/user-attachments/assets/8ad5fb84-9534-46e3-9a1d-09b22500cf5d" />
+
+Addasmdba as secondary group to Oracle user
+<img width="436" height="22" alt="image" src="https://github.com/user-attachments/assets/50490ff8-1197-44e7-8060-f045f2eef778" />
+
+Create Grid User
+<img width="827" height="18" alt="image" src="https://github.com/user-attachments/assets/13fb0442-6bbd-4597-bd54-2945db8d4f7e" />
+
+Change the password for Oracle and Grid user
+<img width="825" height="253" alt="image" src="https://github.com/user-attachments/assets/7e74bc96-98e0-4212-bc65-cec9c0c448a5" />
+
+Create the Directories for Oracle Database installation
+<img width="623" height="58" alt="image" src="https://github.com/user-attachments/assets/114a8f1d-a972-4703-8c2c-425edca2409e" />
+
+Create the Directories for Oracle Grid installation
+<img width="610" height="107" alt="image" src="https://github.com/user-attachments/assets/96953cc3-2317-48e2-bdc5-ddb405b82546" />
+
+Step2. Configure Oracle ASM
+
+Let us configure Oracle ASM
+<img width="628" height="246" alt="image" src="https://github.com/user-attachments/assets/942c3f06-1f63-44c2-975a-a2ccd0d3bc42" />
+
+Load / initiate Oracle ASM
+<img width="526" height="90" alt="image" src="https://github.com/user-attachments/assets/60376003-f29a-4ca5-a5aa-442c1d745744" />
+
