@@ -43,6 +43,29 @@ step3. Create separate ASM Disk for each partition
 <img width="545" height="232" alt="image" src="https://github.com/user-attachments/assets/3b3dd981-05cb-42c2-b098-fa5748232c94" />
 
 
+Step4. Install Grid Software
+Edit Grid user Bash_Profile but take .bash_profile backup before editing it
+
+From grid user
+
+<img width="501" height="55" alt="image" src="https://github.com/user-attachments/assets/d2f33121-ab0b-4bbe-b810-ec18e9594d94" />
+<img width="332" height="21" alt="image" src="https://github.com/user-attachments/assets/6f4f5b86-5ab3-492c-ac98-3f9ab80c47a6" />
+
+<img width="626" height="341" alt="image" src="https://github.com/user-attachments/assets/e6723cd9-155f-415d-977c-77bc92c5f1c3" />
+
+Save and close vi editor. Execute the bash profile and check the environment variables
+<img width="601" height="132" alt="image" src="https://github.com/user-attachments/assets/a9402949-afe9-4299-a330-ad32d6570435" />
+
+From Root
+<img width="670" height="371" alt="image" src="https://github.com/user-attachments/assets/93f203aa-a614-4dfd-9327-0ccbe26406dc" />
+
+Unzip 19c grid software under grid home 
+
+
+
+
+
+
 
 
 
