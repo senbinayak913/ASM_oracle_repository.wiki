@@ -29,3 +29,7 @@ Let us configure Oracle ASM
 Load / initiate Oracle ASM
 <img width="526" height="90" alt="image" src="https://github.com/user-attachments/assets/60376003-f29a-4ca5-a5aa-442c1d745744" />
 
+Add new disk group 30gb
+<img width="942" height="785" alt="image" src="https://github.com/user-attachments/assets/6542dd68-47e7-4f2a-b64e-933f34db36c7" />
+
+
