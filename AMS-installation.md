@@ -33,5 +33,18 @@ Add new disk group 30gb
 <img width="942" height="785" alt="image" src="https://github.com/user-attachments/assets/6542dd68-47e7-4f2a-b64e-933f34db36c7" />
 <img width="1353" height="355" alt="image" src="https://github.com/user-attachments/assets/8d980f1e-a8f3-4332-921a-c05fc132e067" />
 
+Start virtual machine and login as root user to format the newly added disk
+<img width="677" height="572" alt="image" src="https://github.com/user-attachments/assets/c6abe5b1-29f8-449e-8e6d-60b2f8758319" />
+
+In the above output the/dev/sdb is not yet formatted. Let's create 3 partitions on sdb
+<img width="706" height="686" alt="image" src="https://github.com/user-attachments/assets/7937d081-dfff-4909-ae40-2dd44747a3be" />
+
+step3. Create separate ASM Disk for each partition
+<img width="545" height="232" alt="image" src="https://github.com/user-attachments/assets/3b3dd981-05cb-42c2-b098-fa5748232c94" />
+
+
+
+
+
 
 
