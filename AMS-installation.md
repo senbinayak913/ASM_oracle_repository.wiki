@@ -70,6 +70,19 @@ Unzip 19c grid software under grid home
 
 
 
+from grid user
+<img width="477" height="51" alt="image" src="https://github.com/user-attachments/assets/1aa0370f-a577-4030-a7a6-8837bc1135bd" />
+<img width="767" height="586" alt="image" src="https://github.com/user-attachments/assets/f8fcf141-883c-4b9d-9b86-2993ce46aa54" />
+<img width="793" height="598" alt="image" src="https://github.com/user-attachments/assets/c7f134a8-4299-4e43-af86-782ee87c2aeb" />
+<img width="797" height="602" alt="image" src="https://github.com/user-attachments/assets/e7c31a09-e474-4171-9889-c0499c45e42b" />
+<img width="796" height="607" alt="image" src="https://github.com/user-attachments/assets/b0454bce-cadd-4df1-bfd7-b0fd554383fc" />
+<img width="797" height="606" alt="image" src="https://github.com/user-attachments/assets/08271e70-9d91-4acc-a992-e1ba0ba1a2b2" />
+<img width="795" height="603" alt="image" src="https://github.com/user-attachments/assets/dd1df940-4e99-4dfc-aa8a-693e3ac2c43f" />
+
+
+
+
+
 
 
 
