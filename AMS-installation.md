@@ -16,6 +16,13 @@ Change the password for Oracle and Grid user
 <img width="825" height="253" alt="image" src="https://github.com/user-attachments/assets/7e74bc96-98e0-4212-bc65-cec9c0c448a5" />
 
 Create the Directories for Oracle Database installation
+<img width="760" height="20" alt="image" src="https://github.com/user-attachments/assets/d6493cac-2357-40c5-86db-9139e88e321a" />
+
+##Grid
+Start the gridSetup.sh which will install grid software
+<img width="1265" height="297" alt="image" src="https://github.com/user-attachments/assets/32bc4e5f-b41b-497e-b668-45fdbf130d6b" />
+
+
 <img width="623" height="58" alt="image" src="https://github.com/user-attachments/assets/114a8f1d-a972-4703-8c2c-425edca2409e" />
 
 Create the Directories for Oracle Grid installation
