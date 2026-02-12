@@ -31,5 +31,7 @@ Load / initiate Oracle ASM
 
 Add new disk group 30gb
 <img width="942" height="785" alt="image" src="https://github.com/user-attachments/assets/6542dd68-47e7-4f2a-b64e-933f34db36c7" />
+<img width="1353" height="355" alt="image" src="https://github.com/user-attachments/assets/8d980f1e-a8f3-4332-921a-c05fc132e067" />
+
 
 
