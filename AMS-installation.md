@@ -83,7 +83,20 @@ from grid user
 <img width="792" height="602" alt="image" src="https://github.com/user-attachments/assets/f4200a95-d45d-4d5a-a35d-22344526f00c" />
 <img width="792" height="602" alt="image" src="https://github.com/user-attachments/assets/537bd241-5178-444b-9d27-b2ca13cd4f19" />
 <img width="922" height="66" alt="image" src="https://github.com/user-attachments/assets/e323efc8-d2a2-46ff-a85a-e6db8a47b220" />
+<img width="798" height="606" alt="image" src="https://github.com/user-attachments/assets/2856fdec-1550-4663-b356-8f0e91807c91" />
+<img width="790" height="603" alt="image" src="https://github.com/user-attachments/assets/42cc0209-0ed0-412b-850c-b89185c84d68" />
+<img width="798" height="612" alt="image" src="https://github.com/user-attachments/assets/d820e53d-642e-4abf-aabe-ae573d52785d" />
+<img width="513" height="62" alt="image" src="https://github.com/user-attachments/assets/490bfaae-f3ae-4427-9eff-07842e14b8c6" />
+<img width="1083" height="742" alt="image" src="https://github.com/user-attachments/assets/4b76e9aa-94dd-41e7-953e-cc69a443b6e2" />
+<img width="792" height="602" alt="image" src="https://github.com/user-attachments/assets/31fff541-7a6b-4927-a82f-e000eef276ce" />
 
+Configure ASM Diskgroups
+The grid installer allows you to only create one diskgroup (DATA). We need to start the asmca utility in order to create DATA and FRA diskgroup which are required for database installation. Click on Create
+<img width="1566" height="591" alt="image" src="https://github.com/user-attachments/assets/7778449a-106e-4590-895d-c7b1b54ffc13" />
+<img width="947" height="592" alt="image" src="https://github.com/user-attachments/assets/f321ecfc-daf9-4a93-b4d3-2f6a8ebdfeed" />
+<img width="943" height="597" alt="image" src="https://github.com/user-attachments/assets/54bc6dd6-55d7-4a1f-863c-4299ca3847ca" />
+<img width="943" height="597" alt="image" src="https://github.com/user-attachments/assets/5f440aa2-0793-4091-9cbd-083f419ed9ff" />
+<img width="942" height="607" alt="image" src="https://github.com/user-attachments/assets/a5b976f5-3e3b-4fd4-b49f-7e7c969222ce" />
 
 
 
