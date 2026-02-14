@@ -85,6 +85,21 @@
 <img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/1383f782-01a7-4e86-ae17-1fea37fdbc2d" />
 <img width="797" height="606" alt="image" src="https://github.com/user-attachments/assets/33b7406a-bb5d-4667-bfea-32af17a1c079" />
 <img width="1041" height="752" alt="image" src="https://github.com/user-attachments/assets/994e30ed-4690-45e8-bb05-318cccef1d5a" />
+<img width="800" height="607" alt="image" src="https://github.com/user-attachments/assets/debe7a46-95ae-41b3-883e-5aad93bd7466" />
+
+### Configure ASM Diskgroups
+### The grid installer allows you to only create one diskgroup (DATA). We need to start the asmca utility in order to create DATA and FRA diskgroup which are required for database installation. Click on Create
+
+<img width="370" height="87" alt="image" src="https://github.com/user-attachments/assets/d3a1521e-d13c-4e64-8e9e-f7b515c9b9c8" />
+<img width="946" height="600" alt="image" src="https://github.com/user-attachments/assets/7439a91e-a659-4f7b-907d-d91df7df8aef" />
+<img width="947" height="595" alt="image" src="https://github.com/user-attachments/assets/53979610-77b8-41aa-abd2-e33cd73fe69a" />
+<img width="947" height="596" alt="image" src="https://github.com/user-attachments/assets/3ee8c803-d382-469a-86aa-c568c9d38620" />
+<img width="946" height="602" alt="image" src="https://github.com/user-attachments/assets/42f1f27e-ca18-4290-a70a-5f9fa957e3d1" />
+
+
+
+
+
 
 
 
