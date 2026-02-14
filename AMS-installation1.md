@@ -95,6 +95,13 @@
 <img width="947" height="595" alt="image" src="https://github.com/user-attachments/assets/53979610-77b8-41aa-abd2-e33cd73fe69a" />
 <img width="947" height="596" alt="image" src="https://github.com/user-attachments/assets/3ee8c803-d382-469a-86aa-c568c9d38620" />
 <img width="946" height="602" alt="image" src="https://github.com/user-attachments/assets/42f1f27e-ca18-4290-a70a-5f9fa957e3d1" />
+<img width="945" height="602" alt="image" src="https://github.com/user-attachments/assets/654d2e06-e85b-4b16-93ec-de16b68d9687" />
+
+## Install Oracle Software
+### Edit Oracle user bash profile and put below
+### From oracle user
+
+<img width="526" height="96" alt="image" src="https://github.com/user-attachments/assets/c833cd3f-2b46-4b05-9639-7b3f7166dce2" />
 
 
 
