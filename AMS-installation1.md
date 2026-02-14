@@ -114,6 +114,9 @@
 <img width="745" height="26" alt="image" src="https://github.com/user-attachments/assets/31156d89-572d-42d9-829b-b90708512179" />
 <img width="605" height="22" alt="image" src="https://github.com/user-attachments/assets/a071f25e-e0a9-4ac6-90d6-c6c86fda15ff" />
 
+<img width="402" height="101" alt="image" src="https://github.com/user-attachments/assets/a2130d65-f141-47fd-a2f4-0274b86ef788" />
+<img width="881" height="272" alt="image" src="https://github.com/user-attachments/assets/ec3afea2-a719-4b38-b03e-763dcc7e7301" />
+
 
 ## From Oracle user
 ### Start the runinstaller
