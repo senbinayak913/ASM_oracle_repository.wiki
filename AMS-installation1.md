@@ -102,6 +102,17 @@
 ### From oracle user
 
 <img width="526" height="96" alt="image" src="https://github.com/user-attachments/assets/c833cd3f-2b46-4b05-9639-7b3f7166dce2" />
+<img width="863" height="781" alt="image" src="https://github.com/user-attachments/assets/73e45c81-033a-4807-bb0d-386d3042f4d4" />
+
+### Execute the Bash_Profile
+
+<img width="530" height="145" alt="image" src="https://github.com/user-attachments/assets/12ebce7f-0398-47fb-a0b2-047698430813" />
+
+From Root user
+### Unzip the Oracle software
+<img width="587" height="202" alt="image" src="https://github.com/user-attachments/assets/73e6650f-9116-4ead-9ddb-ac921e6a4310" />
+<img width="745" height="26" alt="image" src="https://github.com/user-attachments/assets/31156d89-572d-42d9-829b-b90708512179" />
+
 
 
 
@@ -111,6 +122,7 @@
 
 
 /u01/app/grid/product/19c/grid_home
+cd /u01/app/oracle/product/19c/dbhome_1/
 
 
 
