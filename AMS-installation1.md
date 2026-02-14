@@ -52,6 +52,18 @@
 ## Install Grid Software
 ### Edit Grid user Bash_Profile but take .bash_profile backup before editing it
 
+<img width="547" height="68" alt="image" src="https://github.com/user-attachments/assets/50f3e90b-0fa8-45b4-9dd7-ee942be6f219" />
+<img width="647" height="350" alt="image" src="https://github.com/user-attachments/assets/46e3397f-5e59-4dd8-8f10-a74af8111d1c" />
+
+### Save and close vi editor. Execute the bash profile and check the environment variables
+<img width="502" height="133" alt="image" src="https://github.com/user-attachments/assets/d3557b88-4211-4c73-a61d-7373156e743a" />
+
+## From Root
+<img width="772" height="213" alt="image" src="https://github.com/user-attachments/assets/891f737f-1960-4d81-9e46-f952e89255da" />
+
+### Unzip 19c grid software under grid home 
+<img width="755" height="46" alt="image" src="https://github.com/user-attachments/assets/460c8655-2d9b-4781-8baf-08c4695687a4" />
+
 
 
 
