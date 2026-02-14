@@ -63,7 +63,31 @@
 
 ### Unzip 19c grid software under grid home 
 <img width="755" height="46" alt="image" src="https://github.com/user-attachments/assets/460c8655-2d9b-4781-8baf-08c4695687a4" />
+<img width="587" height="27" alt="image" src="https://github.com/user-attachments/assets/5bc45693-85fb-444b-a917-15282e64ce59" />
 
+## Grid User
+###  Start the gridSetup.sh which will install grid software
+<img width="530" height="56" alt="image" src="https://github.com/user-attachments/assets/a6ad2578-aeb7-4b7a-a9ab-d94c46dccf2b" />
+<img width="791" height="596" alt="image" src="https://github.com/user-attachments/assets/87437a37-eeec-4df7-a799-e2ed5941a865" />
+<img width="792" height="601" alt="image" src="https://github.com/user-attachments/assets/73dd5fda-6722-4361-995f-7370dc64609d" />
+<img width="786" height="597" alt="image" src="https://github.com/user-attachments/assets/f8b7a6f9-7ca1-4f6b-aee2-cd0de8353c83" />
+<img width="787" height="597" alt="image" src="https://github.com/user-attachments/assets/584d4045-54ec-4449-9eec-6dc15ecd295e" />
+<img width="787" height="602" alt="image" src="https://github.com/user-attachments/assets/ff1fbc4d-f0ac-421a-8bae-c4e43730fb56" />
+<img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/fce1c096-9323-48ad-845d-715b1434cd3f" />
+<img width="796" height="603" alt="image" src="https://github.com/user-attachments/assets/3bbe8c42-66f8-4701-ad4f-0269da31d01d" />
+<img width="791" height="606" alt="image" src="https://github.com/user-attachments/assets/21a6a125-d529-4181-95c0-5bab108227ca" />
+<img width="791" height="600" alt="image" src="https://github.com/user-attachments/assets/2f7f63bd-d75c-44cd-9489-3117d669139f" />
+<img width="785" height="595" alt="image" src="https://github.com/user-attachments/assets/845cb444-5be4-4f8f-97aa-082d78ec0c3c" />
+<img width="788" height="601" alt="image" src="https://github.com/user-attachments/assets/71433021-8718-40ef-9757-9f84bab4248b" />
+<img width="797" height="652" alt="image" src="https://github.com/user-attachments/assets/c93b1aee-3e27-4d78-824a-2c68c5ebcab2" />
+<img width="980" height="53" alt="image" src="https://github.com/user-attachments/assets/b5c515f2-f5a5-4de4-a399-12481e4e0502" />
+<img width="797" height="606" alt="image" src="https://github.com/user-attachments/assets/a42a1df2-e2e9-4ab1-8098-75321367ffc0" />
+<img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/1383f782-01a7-4e86-ae17-1fea37fdbc2d" />
+<img width="1041" height="752" alt="image" src="https://github.com/user-attachments/assets/994e30ed-4690-45e8-bb05-318cccef1d5a" />
+
+
+
+/u01/app/grid/product/19c/grid_home
 
 
 
