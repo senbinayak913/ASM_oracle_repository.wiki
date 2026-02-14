@@ -98,6 +98,46 @@ The grid installer allows you to only create one diskgroup (DATA). We need to st
 <img width="943" height="597" alt="image" src="https://github.com/user-attachments/assets/5f440aa2-0793-4091-9cbd-083f419ed9ff" />
 <img width="942" height="607" alt="image" src="https://github.com/user-attachments/assets/a5b976f5-3e3b-4fd4-b49f-7e7c969222ce" />
 
+Install Oracle Software
+
+Edit Oracle user bash profile and put below
+From oracle user
+<img width="522" height="163" alt="image" src="https://github.com/user-attachments/assets/0abe55cc-84d7-4360-80a4-6457064733fd" />
+<img width="860" height="588" alt="image" src="https://github.com/user-attachments/assets/633e9ad1-7184-430b-8869-8fa8235ad784" />
+
+Execute the Bash_Profile
+<img width="493" height="195" alt="image" src="https://github.com/user-attachments/assets/c7df9dd2-a075-40bf-96d3-f3d95372da86" />
+
+From Root
+<img width="1270" height="352" alt="image" src="https://github.com/user-attachments/assets/d9fac7e9-7905-4e60-9a29-00769f70245c" />
+<img width="603" height="32" alt="image" src="https://github.com/user-attachments/assets/b79832f8-ab77-48d4-b14d-4bb9315af7c9" />
+
+<img width="457" height="27" alt="image" src="https://github.com/user-attachments/assets/cc91cdc4-7f05-4757-9af1-d2d1363a0ddd" />
+<img width="792" height="237" alt="image" src="https://github.com/user-attachments/assets/f45633f1-f4c8-4cae-8ad7-67a19e4ac1f9" />
+
+
+From Oracle
+
+<img width="388" height="67" alt="image" src="https://github.com/user-attachments/assets/f34acc2b-1113-41bf-a17d-10ee91222ba6" />
+<img width="801" height="600" alt="image" src="https://github.com/user-attachments/assets/7af3e88e-55ff-4cda-81ed-475eeeb642b9" />
+<img width="787" height="605" alt="image" src="https://github.com/user-attachments/assets/a99f6285-4ecb-4e22-b763-97c567f8dfb6" />
+<img width="795" height="601" alt="image" src="https://github.com/user-attachments/assets/38b64861-3eae-4ab0-b374-ed94826a0a40" />
+<img width="792" height="602" alt="image" src="https://github.com/user-attachments/assets/da676702-30f7-4da1-9f02-bcc1aee07801" />
+<img width="793" height="602" alt="image" src="https://github.com/user-attachments/assets/4c253180-6451-4e81-9896-4d93c81ab072" />
+<img width="797" height="607" alt="image" src="https://github.com/user-attachments/assets/e0706920-df7c-4520-873d-0be9453afef8" />
+<img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/ab3d5946-c4af-46d2-9317-5720a5f550c8" />
+<img width="793" height="603" alt="image" src="https://github.com/user-attachments/assets/61d064b4-9105-4529-93d6-314d09e3059c" />
+<img width="793" height="593" alt="image" src="https://github.com/user-attachments/assets/b6c71bc1-3804-471b-9661-897f30765fb4" />
+<img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/fdc4e167-17bb-4780-84bf-9ecd86dc946b" />
+<img width="790" height="602" alt="image" src="https://github.com/user-attachments/assets/eb6483cf-b802-4e4f-9fa3-dc9a7c3e4908" />
+<img width="787" height="598" alt="image" src="https://github.com/user-attachments/assets/2d2963c3-41c5-4f16-9627-0b22c91e6e97" />
+<img width="795" height="600" alt="image" src="https://github.com/user-attachments/assets/8cabe60f-1545-4338-874b-199f1546faf7" />
+<img width="796" height="602" alt="image" src="https://github.com/user-attachments/assets/51a5bf2a-87ab-446b-a36f-1fc112f4aad7" />
+<img width="815" height="746" alt="image" src="https://github.com/user-attachments/assets/06113adb-4f09-4e90-bf29-e086c0a569bf" />
+<img width="1006" height="477" alt="image" src="https://github.com/user-attachments/assets/4ac5e01c-e7c2-4b27-bbee-35d1a562f6c4" />
+
+
+
 
 
 
