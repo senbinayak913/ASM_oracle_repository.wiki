@@ -108,10 +108,37 @@
 
 <img width="530" height="145" alt="image" src="https://github.com/user-attachments/assets/12ebce7f-0398-47fb-a0b2-047698430813" />
 
-From Root user
+## From Root user
 ### Unzip the Oracle software
 <img width="587" height="202" alt="image" src="https://github.com/user-attachments/assets/73e6650f-9116-4ead-9ddb-ac921e6a4310" />
 <img width="745" height="26" alt="image" src="https://github.com/user-attachments/assets/31156d89-572d-42d9-829b-b90708512179" />
+<img width="605" height="22" alt="image" src="https://github.com/user-attachments/assets/a071f25e-e0a9-4ac6-90d6-c6c86fda15ff" />
+
+
+## From Oracle user
+### Start the runinstaller
+<img width="568" height="76" alt="image" src="https://github.com/user-attachments/assets/cfcd7958-e576-4261-9d5a-048700760574" />
+<img width="800" height="603" alt="image" src="https://github.com/user-attachments/assets/6001d5d5-8d09-4478-a72a-043ac3fc10fc" />
+<img width="797" height="610" alt="image" src="https://github.com/user-attachments/assets/0599c852-8b52-46e3-989a-ee916be91856" />
+<img width="790" height="603" alt="image" src="https://github.com/user-attachments/assets/57394c43-9062-445a-9a9c-d6d0f04f4332" />
+<img width="792" height="606" alt="image" src="https://github.com/user-attachments/assets/4e028b3a-babf-47c0-a7d1-305eb327d345" />
+<img width="797" height="601" alt="image" src="https://github.com/user-attachments/assets/ce63da32-cb1e-45b7-9d2e-d1f741f020ab" />
+<img width="792" height="606" alt="image" src="https://github.com/user-attachments/assets/b1ab9b8e-f43c-4a48-b3a0-be09865698dd" />
+<img width="796" height="606" alt="image" src="https://github.com/user-attachments/assets/81c852ba-296c-4301-bea5-e559b66a77cf" />
+<img width="800" height="605" alt="image" src="https://github.com/user-attachments/assets/f29a989a-42b4-4844-9025-d387d2d7a1ea" />
+<img width="792" height="602" alt="image" src="https://github.com/user-attachments/assets/73681e96-2a3e-4162-86a1-5233dfb23e2c" />
+<img width="797" height="597" alt="image" src="https://github.com/user-attachments/assets/f086a0fd-6913-4450-99ce-c4acf66d3c95" />
+<img width="798" height="606" alt="image" src="https://github.com/user-attachments/assets/34d17eb1-9053-4f07-955c-187fb3fd58c3" />
+
+
+
+
+
+
+
+
+
+
 
 
 
