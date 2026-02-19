@@ -38,6 +38,7 @@ step 12: just click to create database
 step 13: check to finish installation
 <img width="793" height="602" alt="image" src="https://github.com/user-attachments/assets/214acdff-82c9-4201-a667-3654fb3c98be" />
 
+<img width="793" height="598" alt="image" src="https://github.com/user-attachments/assets/c25d6df5-73a1-4579-ad18-219b871f4fd7" />
 
 
 
