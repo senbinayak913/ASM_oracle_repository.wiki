@@ -9,6 +9,7 @@ step 3: choose General Purpose or Trasaction Processing
 step 4: choose create as container database , chick to use local undo tablespace of pdbs 
 and click to create a container database with one or more pdbs
 <img width="797" height="600" alt="image" src="https://github.com/user-attachments/assets/763dc3bb-f961-4c8d-b932-bcc87f6745e7" />
+<img width="787" height="600" alt="image" src="https://github.com/user-attachments/assets/ed569e17-1fde-4068-8625-73f697334a83" />
 
 step 5: choose use following for the database storage attributes and uncheck OMF
 <img width="792" height="598" alt="image" src="https://github.com/user-attachments/assets/0b14201e-75b6-447a-9a62-309072536ab0" />
