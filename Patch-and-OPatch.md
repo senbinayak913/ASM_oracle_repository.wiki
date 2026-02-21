@@ -103,7 +103,7 @@ To check we have requried space
 `$ORACLE_HOME/OPatch/opatch prereq CheckSystemSpace phBaseFile /tmp/patch_list_dbhome.txt`
 <img width="987" height="381" alt="image" src="https://github.com/user-attachments/assets/3c01d1b6-1cf1-407d-a5c8-1d0088e4dae7" />
 
-if space is no avable we add or add dist or clear space
+if space is no available we add or add disk or clear space
 and db and listener shouldn't be up and running while appling patch
 
 <img width="1162" height="83" alt="image" src="https://github.com/user-attachments/assets/8cc6c5db-398c-4ffe-a122-699aa9c5d131" />
@@ -119,6 +119,16 @@ applying patch
 To check patch successfully applied to the system or not
 `/u01/app/oracle/product/19c/dbhome_1/OPatch/opatch lsinv|grep desc`
 <img width="822" height="73" alt="image" src="https://github.com/user-attachments/assets/15582d08-d176-45f9-95aa-b0ca27465232" />
+
+<img width="1565" height="177" alt="image" src="https://github.com/user-attachments/assets/9c255d4b-cd96-4263-8012-cb64670a685a" />
+
+
+Then run varbase
+<img width="1586" height="147" alt="image" src="https://github.com/user-attachments/assets/0fe9e8b1-13f4-48c7-9373-5b9ba9af1ede" />
+<img width="857" height="332" alt="image" src="https://github.com/user-attachments/assets/a1905958-3ca6-43e9-97d0-1121bbd4cd29" />
+
+run utlrp
+<img width="738" height="307" alt="image" src="https://github.com/user-attachments/assets/40917459-b3ce-4114-b4e5-b47fefd0140f" />
 
 
 
