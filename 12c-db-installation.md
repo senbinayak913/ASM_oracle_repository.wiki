@@ -5,3 +5,15 @@ create oracle home directory
 step 2: unzip 12 c Software
 <img width="721" height="177" alt="image" src="https://github.com/user-attachments/assets/7f2aa0ec-578b-4120-b64a-6a4e9a480db9" />
 
+step 3: ./runInstaller
+<img width="722" height="102" alt="image" src="https://github.com/user-attachments/assets/49fbfb01-6aae-48f2-8b06-d9161d45d266" />
+
+
+
+<img width="797" height="598" alt="image" src="https://github.com/user-attachments/assets/cc2b9ba6-68db-4918-98a1-8c1582c489a6" />
+<img width="792" height="592" alt="image" src="https://github.com/user-attachments/assets/d1ccf786-9c21-4ae4-9cce-11cc69bde8a4" />
+<img width="795" height="602" alt="image" src="https://github.com/user-attachments/assets/edfcb2c9-df2e-4a6f-9141-1b5dc981e9fe" />
+<img width="791" height="602" alt="image" src="https://github.com/user-attachments/assets/a9bf4551-9cde-4111-8e33-1bb9c029c0af" />
+<img width="792" height="601" alt="image" src="https://github.com/user-attachments/assets/4e705a36-dc01-4744-b40a-738e2f67e949" />
+<img width="793" height="611" alt="image" src="https://github.com/user-attachments/assets/39a2b5e4-ebf8-4f25-97d3-4bb0668246c5" />
+<img width="755" height="591" alt="image" src="https://github.com/user-attachments/assets/c43bb1c4-af15-40ee-b511-7bf80ae4e37f" />
