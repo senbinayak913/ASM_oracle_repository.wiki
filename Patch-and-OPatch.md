@@ -77,6 +77,11 @@ Before applying a patch with OPatch, you should verify the filesystem (mount poi
 `df -h /u01`
 <img width="533" height="73" alt="image" src="https://github.com/user-attachments/assets/8bd5d1de-363d-4d78-b660-8f650f65c519" />
 
+change the ownership of patch and PatchSearch.xml
+<img width="657" height="300" alt="image" src="https://github.com/user-attachments/assets/cad0d0c6-84f3-4609-92db-5d0bf0104a7a" />
+
+set Prerequst - mean where is the location of Patch
+$ORACLE_HOME/OPatch/opatch prereq CheckConflictAgainstOHWithDetail -phBaseDir <UNZIPPED_PATH_LOCATION>/33803476/33806152
 
 
 
