@@ -81,7 +81,48 @@ change the ownership of patch and PatchSearch.xml
 <img width="657" height="300" alt="image" src="https://github.com/user-attachments/assets/cad0d0c6-84f3-4609-92db-5d0bf0104a7a" />
 
 set Prerequst - mean where is the location of Patch
-$ORACLE_HOME/OPatch/opatch prereq CheckConflictAgainstOHWithDetail -phBaseDir <UNZIPPED_PATH_LOCATION>/33803476/33806152
+`$ORACLE_HOME/OPatch/opatch prereq CheckConflictAgainstOHWithDetail -phBaseDir <UNZIPPED_PATH_LOCATION>/33803476/33806152`
+
+before check the location
+<img width="826" height="127" alt="image" src="https://github.com/user-attachments/assets/333dd4e6-4fac-40ad-998b-e18fccb68eba" />
+
+
+if it runs successfully then we can apply patch
+`$ORACLE_HOME/OPatch/opatch prereq CheckConflictAgainstOHWithDetail -phBaseDir /u01/33859214/33803476/33806152`
+<img width="1237" height="353" alt="image" src="https://github.com/user-attachments/assets/52345c9d-f65a-4b38-91e2-decda6929963" />
+
+new for sub patch
+`$ORACLE_HOME/OPatch/opatch prereq CheckConflictAgainstOHWithDetail -phBaseDir /u01/33859214/33803476/33815596`
+<img width="1215" height="347" alt="image" src="https://github.com/user-attachments/assets/0db7de97-a7dd-430a-9f6e-6bb48fefeca9" />
+
+To check we have requried space 
+<img width="480" height="25" alt="image" src="https://github.com/user-attachments/assets/7aaa0e48-8885-4ee3-9bc4-c690938fe58f" />
+
+<img width="520" height="311" alt="image" src="https://github.com/user-attachments/assets/0a516a5b-ec1e-4e60-b1b0-ad6e9c9f85f7" />
+
+`$ORACLE_HOME/OPatch/opatch prereq CheckSystemSpace phBaseFile /tmp/patch_list_dbhome.txt`
+<img width="987" height="381" alt="image" src="https://github.com/user-attachments/assets/3c01d1b6-1cf1-407d-a5c8-1d0088e4dae7" />
+
+if space is no avable we add or add dist or clear space
+and db and listener shouldn't be up and running while appling patch
+
+<img width="1162" height="83" alt="image" src="https://github.com/user-attachments/assets/8cc6c5db-398c-4ffe-a122-699aa9c5d131" />
+<img width="765" height="212" alt="image" src="https://github.com/user-attachments/assets/154d50bc-582e-4fec-b06d-2ad6db268bf0" />
+<img width="1217" height="133" alt="image" src="https://github.com/user-attachments/assets/fe6e6d11-67f0-429a-8675-656a536279cd" />
+
+applying patch
+`$ORACLE_HOME/OPatch/opatch apply /u01/33859214/33803476/33806152`
+
+<img width="1900" height="655" alt="image" src="https://github.com/user-attachments/assets/2cf05649-1e1c-47de-a7fe-99b87b5a5632" />
+<img width="1001" height="260" alt="image" src="https://github.com/user-attachments/assets/873829ab-f796-4963-8eed-a394cc17c677" />
+
+To check patch successfully applied to the system or not
+`/u01/app/oracle/product/19c/dbhome_1/OPatch/opatch lsinv|grep desc`
+<img width="822" height="73" alt="image" src="https://github.com/user-attachments/assets/15582d08-d176-45f9-95aa-b0ca27465232" />
+
+
+
+
 
 
 
