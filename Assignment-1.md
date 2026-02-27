@@ -36,6 +36,8 @@ Those are DEFERRED
 `select NAME, VALUE,ISSYS_MODIFIABLE from v$parameter where ISSYS_MODIFIABLE ='FALSE';`
 <img width="1236" height="541" alt="image" src="https://github.com/user-attachments/assets/30fcce05-8102-41e6-af4f-a0b97154a052" />
 
+
+
 How to set recovery file destination to '/u01/app/oracle/FRA'
 `alter system set db_recovery_file_dest_size = 8900 scope=both;`
 <img width="731" height="73" alt="image" src="https://github.com/user-attachments/assets/74deb41d-b571-4818-923e-e5d541823ce1" />
