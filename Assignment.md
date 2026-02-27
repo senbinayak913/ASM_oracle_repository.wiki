@@ -37,6 +37,33 @@ Those are DEFERRED
 <img width="1236" height="541" alt="image" src="https://github.com/user-attachments/assets/30fcce05-8102-41e6-af4f-a0b97154a052" />
 
 
+# Assignment 2 PROCESS & SESSION:
+
+How to check total/active/inactive session?
+`select count(*) as total_session from v$session;`
+<img width="487" height="92" alt="image" src="https://github.com/user-attachments/assets/c5e03a11-dd11-4108-9a05-88055e63604e" />
+
+`select status,count(*) from v$session group by status;`
+<img width="538" height="117" alt="image" src="https://github.com/user-attachments/assets/98a02145-79c3-47dd-beea-ef242e4d8464" />
+
+How to identify and kill inactive session?
+`select username,status,count(*) from v$session where username is not null group by username,status order by username;`
+<img width="740" height="82" alt="image" src="https://github.com/user-attachments/assets/15f614e6-95a2-487d-9e65-f701b660349c" />
+
+How to kill multiple inactive session via script?
+<img width="472" height="68" alt="image" src="https://github.com/user-attachments/assets/a5963507-a247-4c96-83a4-d3a544aa0264" />
+
+
+Commands to check blocking session?
+`select blocking_session,sid,serial#,wait_class,seconds_in_wait from v$session where blocking_session is not null;`
+<img width="1061" height="70" alt="image" src="https://github.com/user-attachments/assets/4b313065-09ee-4c0e-b723-6f299fa9b25f" />
+
+How to increase process parameters?
+`ALTER SYSTEM SET processes = 500 SCOPE=SPFILE;`
+<img width="688" height="352" alt="image" src="https://github.com/user-attachments/assets/e04e5daa-961b-47e3-966f-36e415bb03de" />
+
+
+
 
 How to set recovery file destination to '/u01/app/oracle/FRA'
 `alter system set db_recovery_file_dest_size = 8900 scope=both;`
@@ -65,6 +92,8 @@ How to disable archivelog?
 How to Check size of archive generation per day ?
 `SQL>  SELECT TO_CHAR(first_time, 'YYYY-MM-DD') AS archive_date,SUM(blocks * block_size) as MB FROM v$archived_log GROUP BY TO_CHAR(first_time, 'YYYY-MM-DD') ORDER BY archive_date;`
 <img width="1661" height="182" alt="image" src="https://github.com/user-attachments/assets/0d07c206-ccf0-4edd-8ba4-1a935ddcaefe" />
+
+
 
 
 
