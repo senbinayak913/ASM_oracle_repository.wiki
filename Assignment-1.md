@@ -1,4 +1,20 @@
 
+# Assignment 1
+Create pfile from spfile to location '/home/oracle/init<sid.ora>'
+<img width="696" height="85" alt="image" src="https://github.com/user-attachments/assets/458e5afa-7c2f-4e3f-b72a-ea658c089ee8" />
+<img width="785" height="537" alt="image" src="https://github.com/user-attachments/assets/074c388d-4bd6-470a-9b6a-1078187d1e4a" />
+
+Create password file with sys password as oracle1
+<img width="492" height="65" alt="image" src="https://github.com/user-attachments/assets/e17a50e9-426b-4f02-a039-da30081a1fb0" />
+<img width="677" height="200" alt="image" src="https://github.com/user-attachments/assets/2e45ead9-8637-4937-a00c-e67f6777832c" />
+
+Create parameterfile in different location /u01 & start the DB to up and running condition
+<img width="912" height="340" alt="image" src="https://github.com/user-attachments/assets/0e0324df-a824-40cc-9ee3-a695145106a4" />
+
+How to check all parameters associated with database?
+<img width="807" height="741" alt="image" src="https://github.com/user-attachments/assets/2040a916-fac3-4b60-8b4c-c570ff15b9f5" />
+
+
 How to set recovery file destination to '/u01/app/oracle/FRA'
 `alter system set db_recovery_file_dest_size = 8900 scope=both;`
 <img width="731" height="73" alt="image" src="https://github.com/user-attachments/assets/74deb41d-b571-4818-923e-e5d541823ce1" />
