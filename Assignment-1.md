@@ -1,19 +1,40 @@
 
 # Assignment 1
-Create pfile from spfile to location '/home/oracle/init<sid.ora>'
+### Create pfile from spfile to location '/home/oracle/init<sid.ora>'
 <img width="696" height="85" alt="image" src="https://github.com/user-attachments/assets/458e5afa-7c2f-4e3f-b72a-ea658c089ee8" />
 <img width="785" height="537" alt="image" src="https://github.com/user-attachments/assets/074c388d-4bd6-470a-9b6a-1078187d1e4a" />
 
-Create password file with sys password as oracle1
+### Create password file with sys password as oracle1
 <img width="492" height="65" alt="image" src="https://github.com/user-attachments/assets/e17a50e9-426b-4f02-a039-da30081a1fb0" />
 <img width="677" height="200" alt="image" src="https://github.com/user-attachments/assets/2e45ead9-8637-4937-a00c-e67f6777832c" />
 
-Create parameterfile in different location /u01 & start the DB to up and running condition
+### Create parameterfile in different location /u01 & start the DB to up and running condition
 <img width="912" height="340" alt="image" src="https://github.com/user-attachments/assets/0e0324df-a824-40cc-9ee3-a695145106a4" />
 
-How to check all parameters associated with database?
+### How to check all parameters associated with database?
 <img width="807" height="741" alt="image" src="https://github.com/user-attachments/assets/2040a916-fac3-4b60-8b4c-c570ff15b9f5" />
 
+### How to change specific parameters with Scope=both/spfile/memory?
+`alter system set open_cursors=500 scope=both;`
+<img width="761" height="436" alt="image" src="https://github.com/user-attachments/assets/0a3756c1-5729-4fe6-a934-91591214973f" />
+
+`SQL> alter system set open_cursors=500 scope=memory;`
+<img width="847" height="547" alt="image" src="https://github.com/user-attachments/assets/bce0edea-08c9-4873-aaa5-ad020beaf279" />
+
+`alter system set processes=400 scope=spfile;`
+<img width="732" height="722" alt="image" src="https://github.com/user-attachments/assets/e6d4e454-71c3-4ca0-8cb7-4ccb3f1cfc77" />
+
+### How to check which parameter files required DB bounce for the changes to get reflected?
+Those are DEFERRED
+<img width="700" height="278" alt="image" src="https://github.com/user-attachments/assets/25a48944-6067-4daa-b59a-5f0b5c8e1a6e" />
+
+### How to check which parameter files which can be change dynamically ?
+`select NAME, VALUE,ISSYS_MODIFIABLE from v$parameter where ISSYS_MODIFIABLE = 'IMMEDIATE';`
+<img width="1208" height="687" alt="image" src="https://github.com/user-attachments/assets/841bc49c-28bf-46c4-bd58-69df5020bc73" />
+
+### How to check which parameter files cannot be changed?
+`select NAME, VALUE,ISSYS_MODIFIABLE from v$parameter where ISSYS_MODIFIABLE ='FALSE';`
+<img width="1236" height="541" alt="image" src="https://github.com/user-attachments/assets/30fcce05-8102-41e6-af4f-a0b97154a052" />
 
 How to set recovery file destination to '/u01/app/oracle/FRA'
 `alter system set db_recovery_file_dest_size = 8900 scope=both;`
