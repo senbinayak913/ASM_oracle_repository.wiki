@@ -128,7 +128,14 @@ i. add the location to /etc/oratab
 ii. set environment variable
 <img width="496" height="52" alt="image" src="https://github.com/user-attachments/assets/4144c78e-d297-40fc-9a15-2028640182ad" />
 
-iii. Create password file and set password as ora@2026
+iii. create directory
+orcl:/u01/app/oracle/product/19.0.0/dbhome_1:N
+[oracle@localhost dbs]$ mkdir -p /u01/app/oracle/oradata/orcl
+[oracle@localhost dbs]$ chown -R oracle:oinstall /u01/app/oracle/oradata
+[oracle@localhost dbs]$ chmod -R 775 /u01/app/oracle/oradata
+<img width="672" height="51" alt="image" src="https://github.com/user-attachments/assets/1d832b56-3844-4907-b4ca-2c23a0ac7ebb" />
+
+iv. Create password file and set password as ora@2026
 <img width="802" height="437" alt="image" src="https://github.com/user-attachments/assets/8af7a4b8-e7a0-49d7-b15d-621e7d0c8a3b" />
 
 step 7: run this sprit to create db
@@ -151,16 +158,6 @@ step 7: run this sprit to create db
 5.
 
 
-
-
-
-
-
-
-
-<img width="997" height="305" alt="image" src="https://github.com/user-attachments/assets/c58a7ea7-879b-4eb4-863d-4c2aaf337345" />
-<img width="446" height="257" alt="image" src="https://github.com/user-attachments/assets/e5f7d615-4c73-4c31-9375-b470e32f712c" />
-<img width="436" height="132" alt="image" src="https://github.com/user-attachments/assets/e98bcfd8-9678-4191-8946-6f8fc4b777cb" />
 
 
 
