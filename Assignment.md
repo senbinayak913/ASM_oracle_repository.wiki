@@ -98,7 +98,7 @@ After
 
 <img width="1527" height="111" alt="image" src="https://github.com/user-attachments/assets/71bdb689-0bef-4059-8897-c7fd51c46a5c" />
 
-# Assignment 3: DB CREATE/DROP & MULTIPLEXING:
+# Assignment 4: DB CREATE/DROP & MULTIPLEXING:
 ## Manual Database Creation
 
 step 1 : Go to the dbs location and you will find there init.ora copy that txt to create initorcl file
@@ -199,17 +199,109 @@ How to start DB in restricted mode.
 How to bring DB to no restricted mode.
 <img width="680" height="571" alt="image" src="https://github.com/user-attachments/assets/c88708c1-76fd-4126-96a5-2ccc1b8ca11c" />
 
+# Assignment 6: Listener & TNSnames
 
+Create listener with port 1721 via netmgr
+<img width="750" height="623" alt="image" src="https://github.com/user-attachments/assets/20745fe3-dbaa-477a-a81a-758bb8a51088" />
 
+Create TNSnames file with manual method
+`cd /u01/app/oracle/product/19.0.0/dbhome_1/network/admin`
+`vi tnsnames.ora`
 
+<img width="990" height="660" alt="image" src="https://github.com/user-attachments/assets/f2a44618-8df2-4917-b2ff-cc2db548af44" />
+<img width="1425" height="582" alt="image" src="https://github.com/user-attachments/assets/0dfedf65-504f-417c-8d9c-87d31a954a44" />
 
+3.Perform DB connectivity using service name:
+-> When Listener is down.
+-> When Listener is up.
+`conn scott/tiger@PROD`
 
+<img width="366" height="71" alt="image" src="https://github.com/user-attachments/assets/a9a02012-b762-4082-b388-77e6a67d5bd6" />
 
+`lsnrctl start listener1`
+<img width="840" height="567" alt="image" src="https://github.com/user-attachments/assets/e1b7ca0c-f136-4f9b-a8da-7455773ac3c4" />
 
+`lsnrctl stop listener1`
+<img width="760" height="151" alt="image" src="https://github.com/user-attachments/assets/69af2448-c166-4a52-a3f5-120e5fd7a8e3" />
 
+How to stop, start the Listener Process?
+<img width="913" height="706" alt="image" src="https://github.com/user-attachments/assets/3a3bdf83-08b8-4c4c-ae19-642b81ce0c20" />
 
+How to check status of listener?
+`lsnrctl status listener1`
+<img width="850" height="437" alt="image" src="https://github.com/user-attachments/assets/f5215705-1f33-4b3a-a05f-d14f47532f03" />
 
+What command you will use to reload listener?
+`lsnrctl reload listener1`
+<img width="778" height="145" alt="image" src="https://github.com/user-attachments/assets/7e4033bd-89e2-43d8-82bc-d379b06df2ec" />
 
+How to check listener status from OS prompt.?
+`[oracle@localhost ~]$ ps -ef | grep tnslsnr`
+oracle    5324     1  0 21:36 ?        00:00:00 /u01/app/oracle/product/19.0.0/dbhome_1/bin/tnslsnr listener1 -inherit
+oracle    5469  3362  0 21:38 pts/0    00:00:00 grep --color=auto tnslsnr
+
+How to kill listener process (PID) from OS prompt?
+`[oracle@localhost ~]$ kill -9 5324`
+<img width="1072" height="273" alt="image" src="https://github.com/user-attachments/assets/762aaab4-c00f-4093-a0eb-0c273bc015bf" />
+
+How to check listener logs?
+`cd /u01/app/oracle/diag/tnslsnr/localhost/listener1/trace`
+<img width="1101" height="672" alt="image" src="https://github.com/user-attachments/assets/3504e19c-db2c-40dd-a9c4-5af4c6c90bb2" />
+
+# Assignment 7: Tablespace and datafiles
+
+Create a tablespace sha_tb01
+`SQL> create tablespace sha_tb01 datafile '/u01/app/oracle/oradata/PROD/shadb01.dbf' size 50m autoextend on;`
+<img width="973" height="65" alt="image" src="https://github.com/user-attachments/assets/51bc9f58-2dbe-40d0-bbd0-3b6ed1610168" />
+
+Create a datafile named sha_tb01.dbf in /opt/stage/shadb01.dbf with size 2g.
+`alter tablespace sha_tb01 add datafile '/u01/app/oracle/oradata/PROD/shadb02.dbf' size 2g autoextend on;`
+<img width="1030" height="57" alt="image" src="https://github.com/user-attachments/assets/16f37035-84b8-40a7-97f2-9bd8b8e9af4d" />
+
+How to resize datafile sha_tb01.dbf to 4GB
+`alter database datafile'/u01/app/oracle/oradata/PROD/shadb01.dbf' resize 4g;`
+<img width="732" height="60" alt="image" src="https://github.com/user-attachments/assets/92808e4f-23a7-42c3-8ffe-eb9f7530e60e" />
+
+How to check the list of datafiles and tablespaces in the database.
+`SELECT file_id, file_name, tablespace_name, bytes/1024/1024 AS size_mb FROM dba_data_files;`
+<img width="831" height="772" alt="image" src="https://github.com/user-attachments/assets/b61c79eb-ad8c-4067-820c-91b091c49059" />
+
+`select  FILE_ID,FILE_NAME,TABLESPACE_NAME,BYTES from dba_data_files;`
+<img width="692" height="521" alt="image" src="https://github.com/user-attachments/assets/2b75b14a-7175-44ec-92e1-06511fac20ea" />
+
+`SELECT tablespace_name, status, contents FROM dba_tablespaces;`
+<img width="625" height="237" alt="image" src="https://github.com/user-attachments/assets/2002100b-ad12-4574-a371-0bcc67eb8add" />
+
+How will you check the number of datafiles and its size which belongs to spcific tablespace.
+<img width="815" height="187" alt="image" src="https://github.com/user-
+attachments/assets/01d698c3-5e2c-4712-90c1-b33924459ca9" />
+
+# TEMP TABLESPACE:
+Create temp datafile sha_tmp with 200M size
+
+`create temporary tablespace sha_temp tempfile'/u01/app/oracle/oradata/PROD/shatemp01.dbf' size 200m autoextend on;`
+<img width="1087" height="57" alt="image" src="https://github.com/user-attachments/assets/56e1673b-137b-4082-8733-a2ab2e940c8d" />
+
+check number of temp datafile with size
+`select FILE_NAME,BYTES from dba_temp_files;`
+<img width="672" height="161" alt="image" src="https://github.com/user-attachments/assets/9e8c40a4-486c-4302-8dfb-adc42c87649c" />
+
+# Undo Tablespace
+How to add undo datafile with size 1g
+`alter tablespace UNDOTBS1 add datafile'/u01/app/oracle/oradata/PROD/undotbs02.dbf' size 1g autoextend on;`
+<img width="1005" height="295" alt="image" src="https://github.com/user-attachments/assets/d615adde-be5f-4422-a1ec-cd9faa82b962" />
+
+How to check undo retension parameter at Database level?
+`SHOW PARAMETER undo_retention;`
+<img width="736" height="91" alt="image" src="https://github.com/user-attachments/assets/ed038fc7-d428-4b73-b2c0-41a0122a130f" />
+
+How to increase undo retention policy for 1Day?
+`alter system set undo_retention = 86400 scope=both;`
+<img width="720" height="161" alt="image" src="https://github.com/user-attachments/assets/cd7cb637-9334-4398-ab83-b2e40b7d32dd" />
+
+How to drop undo datafile?
+`alter tablespace UNDOTBS1 drop datafile'/u01/app/oracle/oradata/PROD/undotbs02.dbf';`
+<img width="828" height="67" alt="image" src="https://github.com/user-attachments/assets/f9d3b3b5-3c1c-4e05-92a6-37f77ca71e8f" />
 
 
 
