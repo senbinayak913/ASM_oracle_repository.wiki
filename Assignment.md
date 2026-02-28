@@ -131,6 +131,11 @@ ii. set environment variable
 iii. Create password file and set password as ora@2026
 <img width="802" height="437" alt="image" src="https://github.com/user-attachments/assets/8af7a4b8-e7a0-49d7-b15d-621e7d0c8a3b" />
 
+step 7: run this sprit to create db
+<img width="458" height="22" alt="image" src="https://github.com/user-attachments/assets/cced925e-aa33-4d21-8125-b6b117ad7dca" />
+<img width="748" height="462" alt="image" src="https://github.com/user-attachments/assets/19ee158b-c04e-435f-a1e3-d9cf9322c2e4" />
+
+
 
 
 
