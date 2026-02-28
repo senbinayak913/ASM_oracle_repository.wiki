@@ -138,6 +138,8 @@ orcl:/u01/app/oracle/product/19.0.0/dbhome_1:N
 iv. Create password file and set password as ora@2026
 <img width="802" height="437" alt="image" src="https://github.com/user-attachments/assets/8af7a4b8-e7a0-49d7-b15d-621e7d0c8a3b" />
 
+v. startup nomount
+
 step 7: run this sprit to create db
 <img width="458" height="22" alt="image" src="https://github.com/user-attachments/assets/cced925e-aa33-4d21-8125-b6b117ad7dca" />
 <img width="748" height="462" alt="image" src="https://github.com/user-attachments/assets/19ee158b-c04e-435f-a1e3-d9cf9322c2e4" />
@@ -155,7 +157,22 @@ step 7: run this sprit to create db
 4.
 <img width="311" height="41" alt="image" src="https://github.com/user-attachments/assets/3191ea74-905c-40f3-9e98-ec7b9331a41f" />
 
-5.
+### Drop database manually
+
+step 1. set environment then startup mount
+<img width="673" height="527" alt="image" src="https://github.com/user-attachments/assets/fa7baa4d-ff9d-49e4-b5b7-b2791493043c" />
+
+step 2: Place database in restricted mode and then drop database
+
+<img width="811" height="245" alt="image" src="https://github.com/user-attachments/assets/1d012908-27eb-4c04-b420-105efa50e6f5" />
+
+step 3: check all file deleted or not
+<img width="830" height="613" alt="image" src="https://github.com/user-attachments/assets/fdb0e41a-5465-45d3-aef1-0a666673be1e" />
+
+
+
+
+
 
 
 
