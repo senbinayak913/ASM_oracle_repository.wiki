@@ -101,6 +101,50 @@ After
 # Assignment 3: DB CREATE/DROP & MULTIPLEXING:
 ## Manual Database Creation
 
+step 1 : Go to the dbs location and you will find there init.ora copy that txt to create initorcl file
+<img width="768" height="295" alt="image" src="https://github.com/user-attachments/assets/64967d58-4134-454a-be23-32978401aefa" />
+
+step 2 : Read init.ora file
+`cat init.ora`
+<img width="708" height="330" alt="image" src="https://github.com/user-attachments/assets/a729d489-c138-4fa0-b75e-98e6469dfbea" />
+
+step 3: Copy that txt to create initorcl file
+<img width="383" height="21" alt="image" src="https://github.com/user-attachments/assets/d25a392c-2ea4-40dd-b6cc-e5a41ad9e394" />
+
+Make the changes using vi editor like db_name ,adump file location, controlfile location
+<img width="993" height="288" alt="image" src="https://github.com/user-attachments/assets/543c7034-f2cc-4ae7-acd4-d6a296c27aa7" />
+
+step 4: check the changes
+<img width="998" height="315" alt="image" src="https://github.com/user-attachments/assets/11b720c6-bce3-4ee6-955b-f5503933b8bb" />
+
+step 5: create directories for adump and controlfile location
+<img width="933" height="40" alt="image" src="https://github.com/user-attachments/assets/760d4d3a-c466-411a-b58e-25861674bc47" />
+
+step 6: crete password file 
+i. add the location to /etc/oratab
+<img width="380" height="18" alt="image" src="https://github.com/user-attachments/assets/652c3225-40c8-434a-9cc7-30a5d5826ea7" />
+<img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/68dc13aa-3d08-4b2d-ba79-7108fe7883b5" />
+
+ii. set environment variable
+<img width="496" height="52" alt="image" src="https://github.com/user-attachments/assets/4144c78e-d297-40fc-9a15-2028640182ad" />
+
+iii. Create password file and set password as ora@2026
+<img width="802" height="437" alt="image" src="https://github.com/user-attachments/assets/8af7a4b8-e7a0-49d7-b15d-621e7d0c8a3b" />
+
+
+
+
+
+
+
+
+<img width="997" height="305" alt="image" src="https://github.com/user-attachments/assets/c58a7ea7-879b-4eb4-863d-4c2aaf337345" />
+<img width="446" height="257" alt="image" src="https://github.com/user-attachments/assets/e5f7d615-4c73-4c31-9375-b470e32f712c" />
+<img width="436" height="132" alt="image" src="https://github.com/user-attachments/assets/e98bcfd8-9678-4191-8946-6f8fc4b777cb" />
+
+
+
+
 
 
 
