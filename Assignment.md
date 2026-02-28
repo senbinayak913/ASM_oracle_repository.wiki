@@ -93,6 +93,18 @@ After
 `SQL>  SELECT TO_CHAR(first_time, 'YYYY-MM-DD') AS archive_date,SUM(blocks * block_size) as MB FROM v$archived_log GROUP BY TO_CHAR(first_time, 'YYYY-MM-DD') ORDER BY archive_date;`
 <img width="1661" height="182" alt="image" src="https://github.com/user-attachments/assets/0d07c206-ccf0-4edd-8ba4-1a935ddcaefe" />
 
+### How to check FRA Usage?
+`select SPACE_LIMIT/1024/1024/1024 as fra_size,SPACE_USED/1024/1024/1024 as used_gb,SPACE_RECLAIMABLE/1024/1024/1024 as reclaimable_gb from v$recovery_file_dest;`
+
+<img width="1527" height="111" alt="image" src="https://github.com/user-attachments/assets/71bdb689-0bef-4059-8897-c7fd51c46a5c" />
+
+# Assignment 3: DB CREATE/DROP & MULTIPLEXING:
+## Manual Database Creation
+
+
+
+
+
 
 
 
