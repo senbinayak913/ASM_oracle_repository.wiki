@@ -170,6 +170,38 @@ step 3: check all file deleted or not
 <img width="830" height="613" alt="image" src="https://github.com/user-attachments/assets/fdb0e41a-5465-45d3-aef1-0a666673be1e" />
 
 
+## Multiplexing of Controlfile to location '/u02/app/control03.ctl'
+
+step 1 make a new directory called u02
+<img width="478" height="55" alt="image" src="https://github.com/user-attachments/assets/02b15b4c-6aa7-4e04-a7a6-0246104b8cd1" />
+
+step 2: controlfile location and copy to u02
+<img width="743" height="147" alt="image" src="https://github.com/user-attachments/assets/087550ce-2f3a-407f-8b4a-fecd61679771" />
+<img width="827" height="23" alt="image" src="https://github.com/user-attachments/assets/a7d47660-fa57-4a26-8aa7-0ce903cd35ac" />
+
+step 3 : multiplexing
+<img width="1583" height="75" alt="image" src="https://github.com/user-attachments/assets/4450ad4b-6f18-4d28-acd3-02ec710b1d3e" />
+
+step 4:
+<img width="847" height="430" alt="image" src="https://github.com/user-attachments/assets/165b0ea7-1db8-4558-913e-7bfa7c19fec4" />
+
+Multiplexing of Group & Member of Redologfile to different location.
+
+<img width="757" height="276" alt="image" src="https://github.com/user-attachments/assets/e365a867-fc17-4bd1-bda2-6f1cd2c91d63" />
+<img width="866" height="216" alt="image" src="https://github.com/user-attachments/assets/1337c946-d78e-4a8b-9009-6cbb4bbd8743" />
+<img width="696" height="225" alt="image" src="https://github.com/user-attachments/assets/a3ce552a-43b4-47ef-8a08-5e8114d5f36b" />
+
+How to resize relogfile (say from 50MB to 100MB)
+
+# Assignment 5: Startup & Shutdown Stages
+
+How to start DB in restricted mode.
+How to bring DB to no restricted mode.
+<img width="680" height="571" alt="image" src="https://github.com/user-attachments/assets/c88708c1-76fd-4126-96a5-2ccc1b8ca11c" />
+
+
+
+
 
 
 
