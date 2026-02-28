@@ -304,10 +304,45 @@ How to drop undo datafile?
 <img width="828" height="67" alt="image" src="https://github.com/user-attachments/assets/f9d3b3b5-3c1c-4e05-92a6-37f77ca71e8f" />
 
 
+# Assignment 8: user management
 
+Create a user named as SHAUSR
+<img width="388" height="62" alt="image" src="https://github.com/user-attachments/assets/ce513d25-994d-4b11-af0f-f228dbf7e29b" />
 
+How to check number of user and their account status at DB level?
+<img width="782" height="102" alt="image" src="https://github.com/user-attachments/assets/7636f248-13c5-4175-ac0b-be1b7f4ec54b" />
 
+How to lock user account?
+<img width="840" height="175" alt="image" src="https://github.com/user-attachments/assets/32ab00c8-b3d9-4c72-9a6a-1776971a9bfd" />
 
+How to unlock User account?
+<img width="790" height="157" alt="image" src="https://github.com/user-attachments/assets/e05d9bab-1fbf-47ac-97e7-d496ce8946bc" />
 
+How to identify the default tablespace allocated to particular user?
+<img width="862" height="120" alt="image" src="https://github.com/user-attachments/assets/defae60a-2908-44bf-8917-da8076e8b6b5" />
 
+How to drop a user normally and with cascade option?
+<img width="733" height="132" alt="image" src="https://github.com/user-attachments/assets/2c80d514-14b2-4884-887d-592beb036b10" />
+<img width="457" height="137" alt="image" src="https://github.com/user-attachments/assets/f2c10a7d-c558-467d-ac54-5f3aeb5d8780" />
 
+How to check system privilege assinged to a user?
+<img width="571" height="297" alt="image" src="https://github.com/user-attachments/assets/ccd47047-5ece-4425-ae78-a79ea1add145" />
+
+# PRIVILEGES MANAGEMENT
+
+Grant system privileges (create session, create tablespace) to SHAUSR
+<img width="847" height="167" alt="image" src="https://github.com/user-attachments/assets/a07fbc5b-7a66-4e9a-b17f-1d21b33f8fbc" />
+
+Grant same system privileges to SHAUSRI WITH ADMIN OPTION
+<img width="755" height="123" alt="image" src="https://github.com/user-attachments/assets/9a2446a4-b049-41da-8c82-b4ed173ef731" />
+
+How to check which user has ADMIN privileges?
+<img width="947" height="127" alt="image" src="https://github.com/user-attachments/assets/c05bb845-936f-4b6f-9fed-820eec20a5de" />
+
+Grant object privileges (SELECT, INSERT) on HR.EMPLOYEES to SHAUSR
+<img width="733" height="170" alt="image" src="https://github.com/user-attachments/assets/64cb9d6d-3bf9-4727-b7d7-ea08d46ef78c" />
+insert into hr.employees( EMPLOYEE_ID, FIRST_NAME,LAST_NAME,EMAIL, HIRE_DATE,JOB_ID) values (207,'Binayak','Sen','binayak@gamil.com',sysdate,'IT_PROG');
+<img width="805" height="202" alt="image" src="https://github.com/user-attachments/assets/f6c074a4-d319-42d1-8743-254e3ea92902" />
+
+Grant object privileges (SELECT, UPDATE) to SHAUSRI with GRANT OPTION
+<img width="512" height="66" alt="image" src="https://github.com/user-attachments/assets/e61144f0-408f-408f-8961-c961e92b8462" />
