@@ -136,6 +136,21 @@ step 7: run this sprit to create db
 <img width="748" height="462" alt="image" src="https://github.com/user-attachments/assets/19ee158b-c04e-435f-a1e3-d9cf9322c2e4" />
 
 
+1.run this sprit
+<img width="627" height="71" alt="image" src="https://github.com/user-attachments/assets/4d9aebba-291a-4814-9739-c3177981bd43" />
+
+2. run this
+<img width="307" height="38" alt="image" src="https://github.com/user-attachments/assets/261ab143-2629-48f9-9479-3f29cfff3316" />
+
+3. run
+<img width="306" height="23" alt="image" src="https://github.com/user-attachments/assets/6781d548-da11-45a3-88d9-713a73d64288" />
+
+4.
+<img width="311" height="41" alt="image" src="https://github.com/user-attachments/assets/3191ea74-905c-40f3-9e98-ec7b9331a41f" />
+
+5.
+
+
 
 
 
