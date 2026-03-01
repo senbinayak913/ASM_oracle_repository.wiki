@@ -346,3 +346,48 @@ insert into hr.employees( EMPLOYEE_ID, FIRST_NAME,LAST_NAME,EMAIL, HIRE_DATE,JOB
 
 Grant object privileges (SELECT, UPDATE) to SHAUSRI with GRANT OPTION
 <img width="512" height="66" alt="image" src="https://github.com/user-attachments/assets/e61144f0-408f-408f-8961-c961e92b8462" />
+
+# Assignment : Role and profile
+
+Create a role named SHARI
+`SQL> create role SHAR1;`
+
+Grant CREATE SESSION & CREATE TABLESPACE privileges to role
+`SQL> grant create session , create tablespace to SHAR1;`
+<img width="576" height="140" alt="image" src="https://github.com/user-attachments/assets/3d8973b2-e032-4492-b95e-a7067bbaad02" />
+
+Grant role SHARI to user SHAUSR
+`grant SHAR1 to SHAUSR;`
+<img width="507" height="250" alt="image" src="https://github.com/user-attachments/assets/8246f249-0f82-4dae-a32a-c3a861043518" />
+
+Revoke role SHARI from user SHAUSR
+`REVOKE SHAR1 FROM SHAUSR;`
+<img width="332" height="58" alt="image" src="https://github.com/user-attachments/assets/4b42a72d-6a3e-462b-b2d7-f0bd3586a6db" />
+
+
+How to check what privileges a role has?
+`select * from dba_tab_privs where grantee='SHAR1';`
+`select * from dba_sys_privs where grantee='SHAR1';`
+`select * from DBA_ROLE_PRIVS where GRANTEE ='SHAR1';`
+
+<img width="723" height="716" alt="image" src="https://github.com/user-attachments/assets/ce4c3344-d592-4bdb-804c-0edad70af6e4" />
+
+6. How to check how many roles are created at DB level?
+`select count(*) from dba_roles;`
+<img width="377" height="102" alt="image" src="https://github.com/user-attachments/assets/2dc46947-47fc-419f-b1c1-70e7e1b8845a" />
+
+## PROFILE 
+1. How to check which profile is the default?
+`select  PROFILE, RESOURCE_NAME,RESOURCE_TYPE,LIMIT from dba_profiles where PROFILE ='DEFAULT'`
+<img width="1117" height="465" alt="image" src="https://github.com/user-attachments/assets/d6dd220b-88e5-49ca-a5d1-856012e79c2b" />
+
+2. Create a profile with password limits: PASSWORD GRACE TIME 10
+3. Create a profile with resource limits: SESSIONS PER USER UNLIMITED
+
+`create PROFILE SHA_PR limit SESSIONS_PER_USER UNLIMITED PASSWORD_GRACE_TIME 10;`
+<img width="801" height="70" alt="image" src="https://github.com/user-attachments/assets/c73eb86e-9989-4305-be95-8f791c0078d1" />
+
+4.How to assinged profile SHA PR to user SHAUSR
+`alter user SHAUSR PROFILE SHA_PR;`
+<img width="362" height="67" alt="image" src="https://github.com/user-attachments/assets/4ce1711b-06d3-4892-90c2-acd9057acd1c" />
+
