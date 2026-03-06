@@ -37,6 +37,11 @@ Our aim is to shift oracle 12c to 19c binari
 <img width="467" height="58" alt="image" src="https://github.com/user-attachments/assets/854cac18-2e59-4d43-8c20-530feb526916" />
 
 
+os should above 7.9 and atlest oracle 19c software should be installed
+<img width="495" height="381" alt="image" src="https://github.com/user-attachments/assets/2322ee33-f0e0-4918-9080-6b17b16ef5cd" />
+
+
+
 
 
 
