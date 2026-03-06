@@ -3,8 +3,7 @@ First we creating a user called Jim
 ``SQL> create user Jim identified by gordon account unlock;``
 ``SQL> grant create session , create table to Jim;``
 
-<img width="438" height="57" alt="image" src="https://github.com/user-attachments/assets/a53257f4-961d-4340-b014-65ec60764109" />
-
+<img width="556" height="128" alt="image" src="https://github.com/user-attachments/assets/35d16e65-ae02-46cf-a98b-c852d71fa0c5" />
 createing employees table on Jim schema
 
 ``create table employees (empId int primary key,empName varchar(50),dept int, salary decimal(10,2) check(salary > 1000),address varchar2(50),phNo number);``
