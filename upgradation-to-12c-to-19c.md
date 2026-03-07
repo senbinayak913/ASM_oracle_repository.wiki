@@ -33,12 +33,46 @@ if their is a invalid object we needed to valid it
 ``purge dba_recyclebin``
 <img width="582" height="242" alt="image" src="https://github.com/user-attachments/assets/d71f370a-b09b-4159-a1f4-1e9f7386ca3b" />
 
-Our aim is to shift oracle 12c to 19c binari 
+Our aim is to shift oracle 12c to 19c binary 
 <img width="467" height="58" alt="image" src="https://github.com/user-attachments/assets/854cac18-2e59-4d43-8c20-530feb526916" />
 
 
-os should above 7.9 and atlest oracle 19c software should be installed
+os should min 7.7 or above and atlest oracle 19c software should be installed
 <img width="495" height="381" alt="image" src="https://github.com/user-attachments/assets/2322ee33-f0e0-4918-9080-6b17b16ef5cd" />
+
+
+Make a directory where all log related upgradation will be grenarated: I am make it into u02
+cd /u02
+mkdir upgrade_to_19c
+cd  upgrade_to_19c
+pwd
+/u02/upgrade_to_19c
+
+<img width="605" height="128" alt="image" src="https://github.com/user-attachments/assets/73c348c0-27b3-4944-8c76-71915ab68f75" />
+
+We will upgrade using Autoupgrad.jar utility
+``find /u01 -name autoupgr*jar``
+
+<img width="631" height="37" alt="image" src="https://github.com/user-attachments/assets/1194c235-025b-4f59-8fbd-5adaca34187d" />
+
+it will create sample configuration file
+java -jar /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin/autoupgrade.jar -create_sample_file config
+```<img width="1283" height="162" alt="image" src="https://github.com/user-attachments/assets/a78f4a82-e356-4765-af80-a666aa5a9fad" />```
+
+we have make change in sample configuration file
+with the help of autoupgrade utility can multiple databases single with single command
+vi zoho
+
+<img width="418" height="22" alt="image" src="https://github.com/user-attachments/assets/2e355dd8-dd44-4dc1-85af-73ef9dac2218" />
+
+<img width="628" height="376" alt="image" src="https://github.com/user-attachments/assets/d2446f2f-b909-4975-b027-339bc595b2a9" />
+
+
+
+
+
+
+
 
 
 
