@@ -68,6 +68,13 @@ vi zoho
 <img width="628" height="376" alt="image" src="https://github.com/user-attachments/assets/d2446f2f-b909-4975-b027-339bc595b2a9" />
 
 
+now run the first mode upgradation Analyze and database should be in up and running mode
+``java -jar /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin/autoupgrade.jar -config zoho.cfg -mode ANALYZE``
+
+To view what jab are running using lsj in upg promp
+``lsj``
+
+
 
 
 
