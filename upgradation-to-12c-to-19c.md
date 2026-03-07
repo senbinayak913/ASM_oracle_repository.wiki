@@ -88,6 +88,7 @@ third mode of upgradation DEPLOY
 <img width="1918" height="502" alt="image" src="https://github.com/user-attachments/assets/48d0bf22-a393-4a4c-90e8-7477d7f062db" />
 <img width="815" height="408" alt="image" src="https://github.com/user-attachments/assets/f1887d5e-ac20-4b80-838b-34a2c1de1a13" />
 <img width="1007" height="662" alt="image" src="https://github.com/user-attachments/assets/f1f9635b-6d08-44a4-9eee-a8488c4cb8cd" />
+<img width="891" height="407" alt="image" src="https://github.com/user-attachments/assets/22a53c1d-ca9e-4266-87da-e7e4e3e408e6" />
 
 
 
