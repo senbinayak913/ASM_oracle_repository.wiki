@@ -82,6 +82,15 @@ second mode of upgradation FIXUPS
 <img width="1918" height="686" alt="image" src="https://github.com/user-attachments/assets/f6c57efc-1b25-4738-ae07-a3c4919f4a2a" />
 
 
+third mode of upgradation DEPLOY
+``java -jar /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin/autoupgrade.jar -config zoho.cfg -mode DEPLOY``
+
+<img width="1918" height="502" alt="image" src="https://github.com/user-attachments/assets/48d0bf22-a393-4a4c-90e8-7477d7f062db" />
+<img width="815" height="408" alt="image" src="https://github.com/user-attachments/assets/f1887d5e-ac20-4b80-838b-34a2c1de1a13" />
+<img width="1007" height="662" alt="image" src="https://github.com/user-attachments/assets/f1f9635b-6d08-44a4-9eee-a8488c4cb8cd" />
+
+
+
 
 
 
