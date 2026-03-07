@@ -65,7 +65,7 @@ vi zoho
 
 <img width="418" height="22" alt="image" src="https://github.com/user-attachments/assets/2e355dd8-dd44-4dc1-85af-73ef9dac2218" />
 
-<img width="628" height="376" alt="image" src="https://github.com/user-attachments/assets/d2446f2f-b909-4975-b027-339bc595b2a9" />
+<img width="771" height="451" alt="image" src="https://github.com/user-attachments/assets/098f8df9-956d-44fe-b1de-166f07a78db5" />
 
 
 now run the first mode upgradation Analyze and database should be in up and running mode
@@ -73,6 +73,16 @@ now run the first mode upgradation Analyze and database should be in up and runn
 
 To view what jab are running using lsj in upg promp
 ``lsj``
+
+<img width="1317" height="502" alt="image" src="https://github.com/user-attachments/assets/733430e8-7b44-43ba-b031-9bdc551fd821" />
+<img width="880" height="183" alt="image" src="https://github.com/user-attachments/assets/db973cf5-be59-4d50-a1f8-a6e3efd712b9" />
+
+second mode of upgradation FIXUPS
+``java -jar /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin/autoupgrade.jar -config zoho.cfg -mode FIXUPS``
+<img width="1918" height="686" alt="image" src="https://github.com/user-attachments/assets/f6c57efc-1b25-4738-ae07-a3c4919f4a2a" />
+
+
+
 
 
 
