@@ -91,6 +91,33 @@ third mode of upgradation DEPLOY
 <img width="891" height="407" alt="image" src="https://github.com/user-attachments/assets/22a53c1d-ca9e-4266-87da-e7e4e3e408e6" />
 
 
+To check the changes
+<img width="737" height="503" alt="image" src="https://github.com/user-attachments/assets/0dfa64de-b3aa-4d53-ad43-a25d82aeb01c" />
+
+``select version from v$timezone_file;``
+<img width="703" height="366" alt="image" src="https://github.com/user-attachments/assets/9d53a470-2c4b-4527-be17-1202a2d7da30" />
+
+
+``EXEC DBMS_STATS.GATHER_DICTIONARY_STATS;``
+<img width="990" height="490" alt="image" src="https://github.com/user-attachments/assets/2174adb1-3f7b-4795-9af7-aabf20b56f75" />
+
+`` select * from v$restore_point;``
+<img width="1263" height="220" alt="image" src="https://github.com/user-attachments/assets/f8173292-f35b-455e-83f1-727715395cb4" />
+
+``drop restore point AUTOUPGRADE_221145114461854_ZOHO;``
+
+<img width="546" height="158" alt="image" src="https://github.com/user-attachments/assets/98548e8a-54d9-4782-aadb-cf42fff26d80" />
+
+show parameter compatible;
+
+<img width="716" height="120" alt="image" src="https://github.com/user-attachments/assets/1844684c-23b4-4a41-80af-abd15c39eae2" />
+alter system set compatible='19.0.0' scope = spfile;
+<img width="560" height="66" alt="image" src="https://github.com/user-attachments/assets/43c8f9f1-0e60-4ed2-8ad2-1d2e7cd50fd4" />
+<img width="577" height="113" alt="image" src="https://github.com/user-attachments/assets/4428bac6-0c2f-488a-8591-5b0208a86014" />
+
+
+
+
 
 
 
