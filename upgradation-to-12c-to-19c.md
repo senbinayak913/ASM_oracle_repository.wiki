@@ -35,7 +35,7 @@ If any objects are invalid, they must be recompiled.
 ``purge dba_recyclebin``
 <img width="582" height="242" alt="image" src="https://github.com/user-attachments/assets/d71f370a-b09b-4159-a1f4-1e9f7386ca3b" />
 
-Our aim is to shift oracle 12c to 19c binary 
+## Our aim is to shift oracle 12c to 19c binary 
 <img width="467" height="58" alt="image" src="https://github.com/user-attachments/assets/854cac18-2e59-4d43-8c20-530feb526916" />
 
 
