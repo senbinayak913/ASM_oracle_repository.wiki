@@ -65,23 +65,28 @@ create user c##u3 identified by oracle account unlock container=all;
 
 ### switching to cdb
 ``alter session set container=CDB$ROOT;``
+
 <img width="393" height="78" alt="image" src="https://github.com/user-attachments/assets/6733e437-9bba-4525-9475-d77f577a71f8" />
 
 ### Just filtering two common used I created
 ``select username from cdb_users where username IN ('C##U2','C##U3');``
+
 <img width="723" height="108" alt="image" src="https://github.com/user-attachments/assets/d206fde5-328c-4d63-b7ff-64eb081e2647" />
 
 ### To view all the common users 
 ```select username,common from dba_users;```
+
 <img width="368" height="385" alt="image" src="https://github.com/user-attachments/assets/5d2fef87-bf52-4168-baac-c2eb48a372f9" />
 
 ### viewing local user
 
 ### switching to cbd
+
 ``alter session set container=PDB1;``
 <img width="522" height="80" alt="image" src="https://github.com/user-attachments/assets/b56961c2-b579-40f3-be12-e490b809f083" />
 
 ### viewing local user
+
 <img width="678" height="388" alt="image" src="https://github.com/user-attachments/assets/5a7a68e8-5dcc-4767-afed-7283ea4cecff" />
 
 
