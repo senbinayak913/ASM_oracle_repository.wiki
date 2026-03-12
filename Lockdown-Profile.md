@@ -16,7 +16,7 @@ Certain initialization parameters
 
 It is mostly used in cloud / shared database environments where multiple users or applications share the same Container Database (CDB).
 
-## ## 2. Why Lockdown Profiles are Used
+## 2. Why Lockdown Profiles are Used
 
 Main purposes:
 
@@ -44,7 +44,7 @@ Disable UTL_FILE
 
 Disable NETWORK_ACCESS
 
-## ## 3. Architecture Context
+## 3. Architecture Context
 
 Lockdown profiles are used in the Multitenant Architecture of Oracle.
 
@@ -94,7 +94,7 @@ alter system set open_cursors = 500;
 ``alter session set container = CDB$ROOT;``
 <img width="421" height="63" alt="image" src="https://github.com/user-attachments/assets/5d017ff0-21a5-4875-be52-a487bf4c9a5d" />
 
-### ### Dropping a Lockdown Profile
+### Dropping a Lockdown Profile
 ``drop lockdown profile METROPOLIS;``
 <img width="357" height="70" alt="image" src="https://github.com/user-attachments/assets/b544c3eb-deb4-4635-a58a-95214e62068d" />
 
