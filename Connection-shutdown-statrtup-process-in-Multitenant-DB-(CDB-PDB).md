@@ -38,7 +38,10 @@ Seed PDB | Template for creating new PDBs (PDB$SEED)
 ``ALTER PLUGGABLE DATABASE ALL OPEN;``
 
 <img width="387" height="67" alt="image" src="https://github.com/user-attachments/assets/44f0bdc2-1620-459f-a9fb-7c00fd0bfd90" />
+
 ## Shutdown CDB
+
+
 ``SHUTDOWN IMMEDIATE;``
 <img width="251" height="63" alt="image" src="https://github.com/user-attachments/assets/504b3e70-a6b3-4d1a-a619-78b4a4676770" />
 
