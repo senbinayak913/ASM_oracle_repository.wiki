@@ -15,3 +15,45 @@ Choose the Begin and End Snapshot IDs
 
 Specify the Report Name (name the file or get pass enter it will choose default file name)
 <img width="678" height="183" alt="image" src="https://github.com/user-attachments/assets/ffb7ab82-29f7-4464-a20d-0395b4c4be9e" />
+
+
+Report
+
+     ADDM Report for Task 'TASK_175'
+          -------------------------------
+
+Analysis Period
+---------------
+AWR snapshot range from 64 to 66.
+Time period starts at 13-MAR-26 10.05.11 AM
+Time period ends at 13-MAR-26 12.30.31 PM
+
+Analysis Target
+---------------
+Database 'PROD' with DB ID 626857547.
+Database version 19.0.0.0.0.
+ADDM performed an analysis of instance prod, numbered 1 and hosted at
+localhost.localdomain.
+
+Activity During the Analysis Period
+-----------------------------------
+Total database time was 5 seconds.
+The average number of active sessions was 0.
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are no findings to report.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+          Additional Information
+          ----------------------
+
+Miscellaneous Information
+-------------------------
+There was no significant database activity to run the ADDM.
+
+
