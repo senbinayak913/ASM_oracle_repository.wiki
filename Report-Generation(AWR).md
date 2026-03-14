@@ -3,7 +3,11 @@ go to the location
 /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin
 
 ## login to database and run 
+
+
 @awrrpt.sql
+
+
 <img width="773" height="271" alt="image" src="https://github.com/user-attachments/assets/1da2d5bd-eea3-4a78-829f-8a0149f1b4cc" />
 
 ## choose the report file type -. html (default)
@@ -9731,5 +9735,4 @@ END;</pre_sqltext>
                 <td align="right" class='awrnc'>384</td>
                 <td align="right" class='awrnc'>1.20</td>
                 <td align="right" class='awrnc'>47</td>
-                <td align="right" class='awrnc'>1.00</td>
- 
+                <td align="right" cla
