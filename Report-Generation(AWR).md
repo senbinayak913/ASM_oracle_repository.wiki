@@ -1,3 +1,41 @@
+# AWR (Automatic Workload Repository)
+
+AWR is a performance monitoring tool that collects, processes, and stores database performance statistics in the database automatically.
+
+It stores historical performance data in the AWR repository inside the database.
+
+## Purpose
+
+AWR helps DBAs to:
+
+Analyze database performance
+
+Identify bottlenecks
+
+Compare database performance over time
+
+Generate performance reports
+
+## How AWR Works
+
+Oracle automatically collects performance statistics.
+
+A snapshot is taken every 60 minutes by default.
+
+These snapshots store information about:
+
+CPU usage
+
+Wait events
+
+SQL execution statistics
+
+Memory usage
+
+I/O statistics
+
+These snapshots are stored in AWR tables in the SYSAUX tablespace
+
 ## How to generate awr report 
 go to the location
 /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin
@@ -9735,4 +9773,4 @@ END;</pre_sqltext>
                 <td align="right" class='awrnc'>384</td>
                 <td align="right" class='awrnc'>1.20</td>
                 <td align="right" class='awrnc'>47</td>
-                <td align="right" cla
+                <td align="right"
