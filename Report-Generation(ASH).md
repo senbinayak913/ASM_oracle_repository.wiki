@@ -1,3 +1,43 @@
+# ASH (Active Session History)
+
+ASH collects information about active sessions every second and stores the data for performance analysis.
+
+ASH helps identify what sessions were doing at a specific moment in time.
+
+## Purpose
+
+ASH helps DBAs to analyze:
+
+Real-time performance problems
+
+Session activity
+
+Wait events
+
+SQL execution issues
+
+## How ASH Works
+
+Oracle samples active sessions every second.
+
+Data is stored in memory (V$ACTIVE_SESSION_HISTORY).
+
+Some of this data is written to AWR for historical analysis.
+
+ASH Data Includes
+
+Session ID
+
+SQL ID
+
+Wait events
+
+Blocking session
+
+CPU usage
+
+Object being accessed
+
 ## How to genarate ASH report 
 go to the location /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin
 
