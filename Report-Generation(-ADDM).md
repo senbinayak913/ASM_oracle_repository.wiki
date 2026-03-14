@@ -1,3 +1,47 @@
+# ADDM (Automatic Database Diagnostic Monitor)
+
+ADDM automatically analyzes AWR data and identifies performance problems.
+
+It provides recommendations to fix the issues.
+
+## Purpose
+
+ADDM helps DBAs:
+
+Identify root causes of performance problems
+
+Detect resource bottlenecks
+
+Provide tuning recommendations
+
+## How ADDM Works
+
+ADDM analyzes two consecutive AWR snapshots.
+
+It identifies problems such as:
+
+CPU bottlenecks
+
+High I/O usage
+
+SQL performance issues
+
+Lock contention
+
+Memory problems
+
+ADDM generates recommendations.
+
+Examples of ADDM Recommendations
+
+Tune specific SQL statements
+
+Increase memory
+
+Reduce I/O contention
+
+Fix locking issues
+
 ## How to genarate ADDM report 
 go to the location /u01/app/oracle/product/19.0.0/dbhome_1/rdbms/admin
 
