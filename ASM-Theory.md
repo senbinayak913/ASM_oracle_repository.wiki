@@ -1,40 +1,40 @@
+# What is ASM (Automatic Storage Management)?
+
+ASM is Oracle’s volume manager and file system used to manage database storage automatically.
+
+Instead of managing files on normal file systems, ASM manages disk groups and distributes database files across disks.
+
+## Key idea
+
+ASM simplifies storage management and improves performance through striping and mirroring.
+
+## Why ASM is Used
+
+Benefits of ASM:
+
+Simplified storage management
+
+Automatic file distribution across disks
+
+Improved I/O performance
+
+Built-in redundancy (mirroring)
+
+Online disk add/remove
+
+No need for third-party volume managers
+
+## ASM Architecture
+
+Main components:
+
+1. ASM Instance
+
+Special Oracle instance that manages disks.
+
 <html>
 <body>
-<!--StartFragment--><h1 data-section-id="16cldgd" data-start="218" data-end="267">What is ASM (Automatic Storage Management)?</h1>
-<p data-start="269" data-end="366"><strong data-start="269" data-end="276">ASM</strong> is Oracle’s volume manager and file system used to manage database storage automatically.</p>
-<p data-start="368" data-end="490">Instead of managing files on normal file systems, ASM manages <strong data-start="430" data-end="445">disk groups</strong> and distributes database files across disks.</p>
-<h3 data-section-id="1a0trnc" data-start="492" data-end="504">Key idea</h3>
-<p data-start="505" data-end="599">ASM simplifies storage management and improves performance through <strong data-start="572" data-end="598">striping and mirroring</strong>.</p>
-<hr data-start="601" data-end="604">
-<h1 data-section-id="8mcvcs" data-start="606" data-end="627">2️⃣ Why ASM is Used</h1>
-<p data-start="629" data-end="645">Benefits of ASM:</p>
-<ul data-start="647" data-end="849">
-<li data-section-id="oswnou" data-start="647" data-end="678">
-<p data-start="649" data-end="678">Simplified storage management</p>
-</li>
-<li data-section-id="1hu933k" data-start="679" data-end="721">
-<p data-start="681" data-end="721">Automatic file distribution across disks</p>
-</li>
-<li data-section-id="149wjc7" data-start="722" data-end="748">
-<p data-start="724" data-end="748">Improved I/O performance</p>
-</li>
-<li data-section-id="a3ng11" data-start="749" data-end="782">
-<p data-start="751" data-end="782">Built-in redundancy (mirroring)</p>
-</li>
-<li data-section-id="17tz12y" data-start="783" data-end="807">
-<p data-start="785" data-end="807">Online disk add/remove</p>
-</li>
-<li data-section-id="1qj66ls" data-start="808" data-end="849">
-<p data-start="810" data-end="849">No need for third-party volume managers</p>
-</li>
-</ul>
-<hr data-start="851" data-end="854">
-<h1 data-section-id="7w0kcz" data-start="856" data-end="878">3️⃣ ASM Architecture</h1>
-<p data-start="880" data-end="896">Main components:</p>
-<h3 data-section-id="s7tylr" data-start="898" data-end="917">1. ASM Instance</h3>
-<p data-start="918" data-end="961">Special Oracle instance that manages disks.</p>
-<p data-start="963" data-end="981">Example processes:</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+<!--StartFragment--><html><head></head><body>
 Process | Description
 -- | --
 RBAL | Rebalancing disks
@@ -42,6 +42,77 @@ ARBn | ASM rebalance worker
 GMON | Disk group monitoring
 PMON | Process monitor
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
+
+### Disk Group
+
+Logical group of disks managed by ASM.
+
+Example:
+
++DATA
++FRA
++REDO
+
+Database files are stored inside disk groups.
+
+###  ASM Disk
+
+Physical storage device added to ASM.
+
+Example:
+
+/dev/oracleasm/disks/DISK1
+/dev/oracleasm/disks/DISK2
+4. ASM File Types
+
+Examples:
+
+Datafiles
+
+Control files
+
+Redo logs
+
+Temp files
+
+Flashback logs
+
+Archive logs
+
+Example path:
+
++DATA/PROD/DATAFILE/system.256.123456
+
+### Some of the more important ASM background processes:
+ARBx These are the slave processes that do the rebalance activity (where x is a number).
+
+ASMB - This process is used to provide information to and from the Cluster Synchronization Service (CSS) used by ASM to manage the disk resources. It is also used to update statistics and provide a heartbeat mechanism.
+
+CKPT - The CKPT process manages cross-instance calls (in RAC).
+
+DBWR - This process manages the SGA buffer cache in the ASM instance. DBWR writes out dirty buffers (changed metadata buffers) from the ASM buffer cache to disk.
+
+GMON - This process is responsible for managing the disk-level activities (drop/offline) and advancing diskgroup compatibility.
+
+KATE - The Konductor or ASM Temporary Errands (KATE) process is used to process disks online. This process runs in the ASM instance and is started only when an offline disk is online.
+
+LGWR - The LGWR process maintains the ASM Active Change Directory (ACD) buffers from the ASM instance and flushes ACD change records to disk.
+
+MARK - The Mark Allocation Unit (AU) for Resync Koordinator (MARK) process coordinates the updates to the Staleness Registry when the disks go offline. This process runs in the RDBMS instance and is started only when disks go offline in ASM redundancy diskgroups.
+
+PING - The PING process measures network latency and has the same functionality in RDBMS instances.
+
+PMON - This manages processes and process death in the ASM instance.
+
+PSP0 - This process spawner process is responsible for creating and managing other Oracle processes.
+
+PZ9x - These processes are parallel slave processes (where x is a number), used in fetching data on behalf of GV$ queries.
+
+RBAL - This opens all device files as part of discovery and coordinates the rebalance activity.
+
+SMON - This process is the system monitor and also acts as a liaison to the Cluster Synchronization Services (CSS) process (in Oracle Clusterware) for node monitoring.
+
+VKTM - This process is used to maintain the fast timer and has the same functionality in the RDBMS instances.
